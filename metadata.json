@@ -1,0 +1,6 @@
+{
+  "name": "Algorithm Analysis Lab 1-2",
+  "description": "Complete solutions, complexity analyses, C/Java/Python code, and interactive trace visualizers for ITER Algorithm Analysis and Design-1 Experiments 01 and 02.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
