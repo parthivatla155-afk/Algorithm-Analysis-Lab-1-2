@@ -1,4 +1,4 @@
-﻿{
+{
     "name":  "react-example",
     "private":  true,
     "version":  "0.0.0",
@@ -9,7 +9,7 @@
                     "preview":  "vite preview",
                     "clean":  "rm -rf dist server.js",
                     "lint":  "tsc --noEmit",
-                    "electron:build":  "vite build \u0026\u0026 electron-builder --win"
+                    "electron:build":  "vite build \u0026\u0026 electron-builder --win --publish never"
                 },
     "dependencies":  {
                          "@google/genai":  "^2.4.0",
@@ -50,5 +50,7 @@
                   "win":  {
                               "target":  "nsis"
                           }
-              }
+              },
+    "description":  "Algorithm Analysis and Design-1 Desktop App",
+    "author":  "parthivatla155-afk"
 }
